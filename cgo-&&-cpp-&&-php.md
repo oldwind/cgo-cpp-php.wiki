@@ -165,7 +165,8 @@ php扩展开发的方案有很多，这里推荐 http://www.laruence.com/2009/04
 	生成一个test文件，我们定义一个test方法，在执行一下
 		
 2. 动态连接库的debug办法
-	保证动态连接库 -g，最好-O0
+	
+        保证动态连接库 -g，最好-O0
 	nm so获取符号
 	gdb 中 在符号处break就可以了
 	尝试在mac下有问题，在linux下面break没有问题
